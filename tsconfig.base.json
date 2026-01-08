@@ -1,0 +1,6 @@
+// this is shared(extended) file for node and app config so, it should contain the code that both supports, node and app(browser)
+{
+    "compilerOptions": {
+        "strict" : true
+    }
+}
